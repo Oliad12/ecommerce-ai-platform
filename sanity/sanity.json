@@ -1,0 +1,25 @@
+{
+  "root": true,
+  "project": {
+    "name": "ecommerce-ai-platform",
+    "basePath": "/studio"
+  },
+  "api": {
+    "projectId": "env.SANITY_STUDIO_PROJECT_ID",
+    "dataset": "env.SANITY_STUDIO_DATASET"
+  },
+  "plugins": [
+    "@sanity/base",
+    "@sanity/default-layout",
+    "@sanity/default-login",
+    "@sanity/desk-tool"
+  ],
+  "env": {
+    "development": {
+      "dataset": "development"
+    },
+    "production": {
+      "dataset": "production"
+    }
+  }
+}
